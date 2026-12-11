@@ -10,6 +10,7 @@ Raspberry Pi 모형 차량의 차선 추종과 손동작 인식을 다룬 캡스
 | 조향장치 없는 주행 | 좌우 DC 모터의 속도 차이로 회전, OpenCV 차선 추종과 학습 모델 실험 | [살펴보기](docs/driving-without-servo.md) |
 | 조향장치 있는 주행 | 앞바퀴 서보 조향과 후륜 구동, 경로 추종과 Flask 수동·자율 제어 | [살펴보기](docs/driving-with-servo.md) |
 | 제스처 인식 | MediaPipe 손 관절 추출, NumPy 특징 처리, KNN GO·STOP 분류 | [살펴보기](docs/gesture-recognition.md) |
+| 촬영 영상 물체 검출 | 영상 촬영·프레임 추출·ZIP 압축, 598장 라벨링, YOLO11n 학습과 ONNX 추론 확인 | [데이터 준비와 검증 결과](docs/video-object-detection.md) |
 | 이전 Webots 학습 실험 | 가상 교사 주행에서 데이터 9,000장을 선별하고 영상→좌우 PWM 모델 학습·평가 | [사진과 개발 과정](docs/webots-training.md) |
 | Unity 조향 학습 실험 | 현재 로봇·카메라 기준 합성 영상 2,377장, 영상→조향각·속도 모델 | [실행 사진·두 실험 비교](Auto%20Driving/README.md) |
 
