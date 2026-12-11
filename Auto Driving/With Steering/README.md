@@ -15,7 +15,7 @@
 | `crosswalk.py`, `interaction.py` | 횡단보도 관측과 선택적인 제스처 대기 |
 | `media_capture.py`, `static/`, `templates/` | 촬영·녹화·웹 화면·GIF |
 | `compare_vision.py`, `hough_vision.py`, `replay_path.py` | 오프라인 분석 |
-| `experiments/paper_track/` | 이전 트랙 코드와 팀원 모터 보정본을 합친 한 벌 |
+| [흰 종이 트랙 · 검은 차선](experiments/paper_track/README.md) | 노면·차선 구별, 실물 커브 시험과 팀원 모터 보정 기록 |
 | `experiments/hardware/`, `history/` | 단품 실험·이전 시험·출처 기록 |
 
 ## 기술을 선택한 이유와 인식 과정
