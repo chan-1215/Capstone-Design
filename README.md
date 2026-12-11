@@ -111,6 +111,7 @@ Webots는 모터·물리 조건 실험을 연결하고, Unity는 현재 조향 �
 ## 코드 버전
 
 ```text
+Object Detection/              물체 인식 독립 실험 · 개발 중
 Gesture/                       제스처 공통 모듈·모델·PC 웹캠
 Auto Driving/
   With Steering/               서보 조향 차량과 Flask 통합
@@ -126,4 +127,4 @@ docs/                          구조·변경 이력·출처
 
 촬영 영상 598장을 라벨링하고 YOLO11n 모델을 학습했습니다. ONNX 변환 후 샘플 8장으로 추론 동작을 확인했습니다. 실물 차량의 주행 제어 연동은 향후 과제입니다.
 
-[물체 인식 실험 기록과 향후 계획](docs/video-object-detection.md)
+[물체 인식 실험 기록과 향후 계획](Object%20Detection/README.md)
